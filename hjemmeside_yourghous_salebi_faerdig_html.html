@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="da">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Walk n Talk — Mobil- og internetpakker</title>
+  <meta name="description" content="Walk n Talk — Lokalt dansk teleselskab med enkle, billige mobil- og internetpakker. Kundeservice der smiler og hjælper." />
+  <style>
+    :root{--bg:#061021;--card:#071429;--accent:#06b6d4;--accent2:#10b981;--muted:#9fb6c6;--glass: rgba(255,255,255,0.03)}
+    *{box-sizing:border-box}
+    body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; margin:0;background:linear-gradient(180deg,#021322 0%, #041827 100%);color:#e9f6fb}
+    .container{max-width:1100px;margin:0 auto;padding:28px}
+    header{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:64px;height:64px;border-radius:12px;background:linear-gradient(135deg,var(--accent2),var(--accent));display:flex;align-items:center;justify-content:center;font-weight:800;color:#042027}
+    nav a{color:var(--muted);text-decoration:none;margin-left:16px}
+    nav a:hover{color:#fff}
+
+    .hero{display:grid;grid-template-columns:1fr 380px;gap:28px;align-items:center;padding:28px 0}
+    .hero h1{font-size:34px;margin:0 0 8px}
+    .lead{color:var(--muted);margin:0 0 18px}
+    .cta{display:flex;gap:12px}
+    .btn{background:var(--accent2);color:#042027;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:700}
+    .btn.ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted)}
+
+    .card{background:var(--card);padding:18px;border-radius:14px;box-shadow:0 6px 18px rgba(2,6,23,0.6)}
+    .plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:16px}
+    .plan{padding:14px;border-radius:12px;border:1px solid rgba(255,255,255,0.03)}
+    .plan h3{margin:6px 0}
+    .muted{color:var(--muted)}
+
+    section{padding:36px 0;border-top:1px solid rgba(255,255,255,0.02)}
+    .grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+
+    form{display:grid;gap:10px}
+    input,textarea,select{background:transparent;border:1px solid rgba(255,255,255,0.06);padding:10px;border-radius:8px;color:inherit}
+    textarea{min-height:120px}
+    footer{padding:28px 0;color:var(--muted);font-size:14px}
+
+    @media (max-width:880px){
+      .hero{grid-template-columns:1fr}
+      .logo{width:48px;height:48px}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">WnT</div>
+        <div>
+          <div style="font-weight:800">Walk n Talk</div>
+          <div style="font-size:13px;color:var(--muted)">Mobil, internet og kundeservice — gjort simpelt</div>
+        </div>
+      </div>
+      <nav class="nav">
+        <a href="#om">Om os</a>
+        <a href="#pakker">Pakker</a>
+        <a href="#fordele">Fordele</a>
+        <a href="#kontakt">Kontakt</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <h1>Velkommen til <span style="color:var(--accent2)">Walk n Talk</span></h1>
+          <p class="lead">Et lille, dansk teleselskab med fokus på lave priser, god dækning og personlig kundeservice. Vælg en pakke og kom hurtigt i gang — uden skjulte gebyrer.</p>
+
+          <div class="cta">
+            <a class="btn" href="#pakker">Se vores pakker</a>
+            <a class="btn ghost" href="#kontakt">Bliv kunde</a>
+          </div>
+
+          <div class="card" style="margin-top:18px">
+            <div style="font-weight:700">Kort om os</div>
+            <p class="muted" style="margin:8px 0 0">Walk n Talk er startet for at give alle adgang til simple og gennemsigtige telepakker. Vi hjælper med oprettelse og flytning af numre.</p>
+          </div>
+        </div>
+
+        <aside class="card">
+          <h3 style="margin-top:0">Kundeservice</h3>
+          <p class="muted">Vi svarer typisk inden for 24 timer på hverdage. Ring eller skriv — vi hjælper gerne med at vælge den rigtige pakke.</p>
+          <div style="margin-top:10px"><a class="btn" href="tel:+4512345678">Ring +45 12 34 56 78</a></div>
+        </aside>
+      </section>
+
+      <section id="om">
+        <div class="card">
+          <h2 style="margin-top:0">Om Walk n Talk</h2>
+          <p class="muted">Vi tilbyder mobile abonnementer og hjemmenetværk (bredbånd) med fokus på enkelhed og god service. Ingen skjulte gebyrer — kun ærlige priser.</p>
+          <ul class="muted">
+            <li>Dansk support og administration</li>
+            <li>Nem oprettelse og nummerflyt</li>
+            <li>Transparent prisstruktur</li>
+            <li>75%+ dækning via nationale samarbejdspartnere</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="pakker">
+        <h2 style="margin-top:0">Vores mest populære pakker</h2>
+        <div class="plans">
+          <div class="plan card">
+            <h3>Basis</h3>
+            <p class="muted">30 min tale / 2 GB data</p>
+            <p style="font-weight:800;font-size:18px;margin:6px 0">49 kr./md.</p>
+            <p class="muted" style="margin:0">Ingen bindingsperiode. Perfekt til dig der kun bruger lidt data.</p>
+            <div style="margin-top:10px"><a class="btn" href="#kontakt">Vælg Basis</a></div>
+          </div>
+
+          <div class="plan card">
+            <h3>Standard</h3>
+            <p class="muted">Ubegrænset tale / 20 GB data</p>
+            <p style="font-weight:800;font-size:18px;margin:6px 0">129 kr./md.</p>
+            <p class="muted" style="margin:0">God balance mellem pris og data — populær hos mange.</p>
+            <div style="margin-top:10px"><a class="btn" href="#kontakt">Vælg Standard</a></div>
+          </div>
+
+          <div class="plan card">
+            <h3>Familie</h3>
+            <p class="muted">Op til 4 linjer / delt data 100 GB</p>
+            <p style="font-weight:800;font-size:18px;margin:6px 0">249 kr./md.</p>
+            <p class="muted" style="margin:0">Spar mere ved flere linjer. Gratis opsætning for nye kunder.</p>
+            <div style="margin-top:10px"><a class="btn" href="#kontakt">Vælg Familie</a></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="fordele">
+        <h2 style="margin-top:0">Hvorfor vælge os?</h2>
+        <div class="grid-3">
+          <div class="card">
+            <h3 style="margin-top:0">Ærlig pris</h3>
+            <p class="muted">Vi gemmer ikke ekstra gebyrer. Alt er tydeligt i prisen.</p>
+          </div>
+          <div class="card">
+            <h3 style="margin-top:0">Nem flytning af nummer</h3>
+            <p class="muted">Vi hjælper dig med at flytte dit nuværende nummer uden bøvl.</p>
+          </div>
+          <div class="card">
+            <h3 style="margin-top:0">Lokal support</h3>
+            <p class="muted">Support på dansk — vi taler med kunderne, ikke på teknisk robot-sprog.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="kontakt">
+        <h2 style="margin-top:0">Kontakt & Bliv kunde</h2>
+        <div style="display:grid;grid-template-columns:1fr 320px;gap:18px;align-items:start">
+          <div class="card">
+            <form id="contactForm" onsubmit="return handleSubmit(event)">
+              <label>Navn</label>
+              <input required type="text" id="name" placeholder="Dit fulde navn" />
+
+              <label>E-mail</label>
+              <input required type="email" id="email" placeholder="din@mail.dk" />
+
+              <label>Telefon</label>
+              <input required type="tel" id="phone" placeholder="+45 12 34 56 78" />
+
+              <label>Hvilken pakke?</label>
+              <select id="package">
+                <option>Basis</option>
+                <option>Standard</option>
+                <option>Familie</option>
+              </select>
+
+              <label>Besked (valgfrit)</label>
+              <textarea id="message" placeholder="Skriv ekstra information..."></textarea>
+
+              <button class="btn" type="submit">Send forespørgsel</button>
+            </form>
+            <p id="formMsg" class="muted" style="margin-top:8px"></p>
+          </div>
+
+          <div class="card">
+            <h4 style="margin-top:0">Kontaktoplysninger</h4>
+            <p class="muted">E-mail: <a href="mailto:kontakt@walkntalk.dk">kontakt@walkntalk.dk</a></p>
+            <p class="muted">Telefon: +45 12 34 56 78</p>
+            <p class="muted">Adresse: Eksempelvej 12, 2300 København</p>
+            <p class="muted">CVR: 12345678</p>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap">
+        <div>© <strong>Walk n Talk</strong> — Alle rettigheder forbeholdes.</div>
+        <div class="muted">Vil du have et custom domæne? Skriv, så hjælper vi med opsætningen.</div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    function handleSubmit(e){
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const pkg = document.getElementById('package').value;
+      const message = document.getElementById('message').value.trim();
+      if(!name || !email || !phone){
+        document.getElementById('formMsg').textContent = 'Udfyld venligst navn, e-mail og telefon.';
+        return false;
+      }
+      const subject = encodeURIComponent('Walk n Talk - forespørgsel: ' + pkg + ' (' + name + ')');
+      const body = encodeURIComponent('Pakke: ' + pkg + '
+
+Besked:
+' + message + '
+
+---
+' + name + '
+' + phone + '
+' + email);
+      window.location.href = 'mailto:kontakt@walkntalk.dk?subject=' + subject + '&body=' + body;
+      return true;
+    }
+  </script>
+</body>
+</html>
